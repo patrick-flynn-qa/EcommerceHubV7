@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" thread-count="2">
+<groups>
+<!--<run>
+<include name="sanity"/>
+<include name="regression"/>
+<include name="data"/>
+
+</run>-->
+
+
+</groups>
+
+<listeners>
+    <listener class-name="utilities.ExtentReportUtility" />
+</listeners>
+
+  <test name="ChromeTest">
+  <parameter name="os" value="mac" />
+  <parameter name="browser" value="chrome" />
+    <classes>
+      <class name="testCase.TC02Login"/>
+      <class name="testCase.TC01LaunchApplication"/>
+      <class name="testCase.TC06AddAffiliate"/>
+      <class name="testCase.TC05AddToWishList"/>
+      <class name="testCase.TC03AddToCart"/>
+     <class name="testCase.TC04CompletePurchase"/>
+     <class name="testCase.TC2LoginDatadriven"/>
+    </classes>
+  </test> 
+  
+  <test name="FirefoxTest">
+  <parameter name="os" value="mac" />
+  <parameter name="browser" value="firefox" />
+    <classes>
+      <class name="testCase.TC02Login"/>
+      <class name="testCase.TC01LaunchApplication"/>
+      <class name="testCase.TC06AddAffiliate"/>
+      <class name="testCase.TC05AddToWishList"/>
+      <class name="testCase.TC03AddToCart"/>
+     <class name="testCase.TC04CompletePurchase"/>
+     <class name="testCase.TC2LoginDatadriven"/>
+    </classes>
+  </test> 
+  
+  <!--<test name="SafariTest">
+  <parameter name="os" value="mac" />
+  <parameter name="browser" value="safari" />
+    <classes>
+      <class name="testCase.TC02Login"/>
+      <class name="testCase.TC01LaunchApplication"/>
+      <class name="testCase.TC06AddAffiliate"/>
+      <class name="testCase.TC05AddToWishList"/>
+      <class name="testCase.TC03AddToCart"/>
+     <class name="testCase.TC04CompletePurchase"/>
+     <class name="testCase.TC2LoginDatadriven"/>
+    </classes>
+  </test> -->
+  
+</suite> 
